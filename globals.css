@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: #faf8f5; /* Soft Cream White */
+  color: #1d1412;      /* Warm Deep Charcoal */
+}
+
+.container {
+  max-width: 1280px;
+  margin: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.subheading {
+  color: #5c4e4b;
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.btn-primary {
+  background: #E2583E; /* Saffron Orange */
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.btn-primary:hover {
+  background: #c9442b; /* Darker Saffron hover */
+}
+
+.btn-outline {
+  border: 2px solid #E2583E;
+  color: #E2583E;
+  padding: 14px 28px;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.btn-outline:hover {
+  background: #E2583E;
+  color: white;
+}
